@@ -35,3 +35,24 @@ terraform-output.txt
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Temporary diagnostic output files
+pip-*.txt
+python-*.txt
+ssh-*.txt
+terraform-*.txt
+validate-*.txt
+plan-*.txt
+venv-*.txt
+windows-user.txt
+winget-*.txt
+git-*.txt
+
+# AWS, Docker, Flask and formatting diagnostic outputs
+aws-*.txt
+docker-*.txt
+flask-*.txt
+fmt-*.txt
+
+# AWS CLI diagnostic outputs
+awscli-*.txt
